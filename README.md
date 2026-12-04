@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Niket 👋
 
-<!--
-**niketshinde-tech/niketshinde-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Scientist | Python | SQL | Data Analytics
 
-Here are some ideas to get you started:
+I'm passionate about turning data into meaningful insights and building practical solutions through data analytics and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Database:** SQL, MySQL
+- **Visualization:** Matplotlib, Seaborn, Power BI
+- **Applications:** Streamlit
+
+### 🚀 Featured Project
+**Flipkart Product Analytics & Business Intelligence Dashboard**
+
+- Cleaned and analysed Flipkart product data using Python and Pandas.
+- Stored and queried data using MySQL.
+- Built an interactive six-page dashboard using Streamlit.
+
+🔗 [View My Flipkart Project](https://github.com/niketshinde-tech/Flipkart-Product-Analysis)
+
+### 📚 Currently Learning
+- Machine Learning
+- Exploratory Data Analysis
+- Data Science and AI
+
+### 🤝 Connect With Me
+- GitHub: [@niketshinde-tech](https://github.com/niketshinde-tech)
